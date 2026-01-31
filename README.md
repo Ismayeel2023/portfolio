@@ -284,8 +284,8 @@ This project is open source and available for personal use.
 
 **Maheen Mohamed Ismayeel**
 - Role: Laravel Developer | Python | AI
-- GitHub: [Update with your GitHub URL]
-- Email: [Update with your email]
+- GitHub: [https://github.com/Ismayeel2023]
+- Email: [ismayeel2023@gmail.com]
 
 ---
 
